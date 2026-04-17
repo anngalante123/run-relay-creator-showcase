@@ -1,6 +1,5 @@
 .vercel
 .env.local
 node_modules
-videos/
 videos_orig/
 dl_*.sh
